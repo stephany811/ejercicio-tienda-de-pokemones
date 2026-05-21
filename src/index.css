@@ -1,0 +1,97 @@
+.pokemones-list{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 10px 20px;
+}
+
+.pokemones-cart{
+  height: 200px;
+  margin: 10px 25px;
+  width: 110px;
+  background-color: rgb(54, 20, 58);
+ text-align: center;
+ border-radius: 10px;
+}
+
+p{
+  margin: 0;
+}
+
+button{
+ 
+  height: 30px;
+  background-color: rgb(255, 230, 0);
+  border-style: none;
+  color: rgb(255, 0, 0);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+body{
+  background-color: rgb(14, 1, 26);
+  color: antiquewhite;
+}
+
+ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+li{
+  margin: 10px 14px;
+}
+
+
+
+a{
+  display: inline-block;
+  height: 30px;
+  width: 100px;
+  background-color: yellow;
+  text-align: center;
+  color: red;
+  text-decoration: none;
+  margin-top: 20px;
+  padding-top: 5px;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
+
+
+footer{
+  text-align: center;
+ 
+}
+
+h2, p{text-align: center;}
+
+
+
+.imagenes{
+  height: 200px;
+  margin-left: 120px;
+}
+
+
+.pokes{
+  height: 300px;
+  
+}
+
+.carrito{
+  text-align: center;
+}
+
+
+.carrito ul{
+  display: flex;
+  flex-direction: column;
+}
+
+
+
